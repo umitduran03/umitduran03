@@ -1,8 +1,8 @@
 # Hi, I'm Ümit Duran 👋
 
-Full-Stack & AI Developer focused on shipping production web and mobile applications, AI-powered developer & consumer tools, 3D geospatial interfaces, and applied machine learning pipelines.
+Computer Engineering student at **Alanya Alaaddin Keykubat University (ALKÜ)** building across the stack — from web and mobile apps to AI tools, applied machine learning, and 3D geospatial interfaces.
 
-Currently building **[VibeCheckr](https://thevibecheckr.com)** — a bilingual (EN/TR) privacy-first multimodal AI platform available on web and mobile.
+Currently building **[VibeCheckr](https://thevibecheckr.com)** and expanding across core software engineering, backend systems, and practical AI products.
 
 ---
 
@@ -18,13 +18,18 @@ Currently building **[VibeCheckr](https://thevibecheckr.com)** — a bilingual (
 
 ---
 
-## Technical Stack
+## Skills & Areas
 
-- **Languages:** TypeScript, JavaScript, Python, HTML/CSS
-- **Frontend & Mobile:** Next.js, React, Vite, Tailwind CSS, Framer Motion, Capacitor (iOS & Android), Plasmo
-- **AI & Machine Learning:** Google Gemini API, OpenAI API, PyTorch, TabNet, XGBoost, LightGBM, scikit-learn, Optuna
-- **3D & Geospatial:** Cesium, Mapbox GL, Three.js, Turf.js
-- **Backend & Cloud:** Firebase (Auth, Firestore, Storage), Vercel Serverless Functions, Next.js API Routes
+- **Computer Engineering Fundamentals:** Algorithms & Data Structures, Object-Oriented Programming, Databases & SQL, API & System Design, Git & Linux
+- **Web & Mobile Development:** TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Capacitor (iOS & Android), Browser Extensions
+- **AI & Data Science:** Python, Multimodal & LLM APIs (Gemini, OpenAI), PyTorch, scikit-learn, XGBoost, LightGBM, Optuna
+- **3D, Geospatial & Cloud:** Cesium, Mapbox GL, Three.js, Turf.js, Firebase, Vercel Serverless
+
+---
+
+## Education
+
+- **B.Sc. in Computer Engineering** — Alanya Alaaddin Keykubat University (ALKÜ), Turkey
 
 ---
 
