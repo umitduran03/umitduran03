@@ -1,6 +1,6 @@
 # Hi, I'm Ümit Duran 👋
 
-Computer Engineering student at **Alanya Alaaddin Keykubat University (ALKÜ)** building across the stack — from web and mobile apps to AI tools, applied machine learning, and 3D geospatial interfaces.
+Computer Engineering student at **Alanya Alaaddin Keykubat University (ALKÜ)** building across the stack — from web and mobile apps to AI tools, applied machine learning, 3D geospatial interfaces, and embedded IoT.
 
 Focused on core software engineering, backend systems, applied machine learning, and practical AI & web products.
 
@@ -24,8 +24,10 @@ Focused on core software engineering, backend systems, applied machine learning,
 ## Skills & Areas
 
 - **Computer Engineering Fundamentals:** Algorithms & Data Structures, Object-Oriented Programming, Databases & SQL, API & System Design, Git & Linux
-- **Web & Mobile Development:** TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Capacitor (iOS & Android), Browser Extensions
-- **AI & Data Science:** Python, Multimodal & LLM APIs (Gemini, OpenAI, Ollama), PyTorch, scikit-learn, XGBoost, LightGBM, Optuna
+- **Languages:** TypeScript, JavaScript, Python, C++
+- **Web & Mobile Development:** Next.js, React, Vite, Tailwind CSS, Capacitor (iOS & Android), Browser Extensions
+- **AI & Data Science:** Multimodal & LLM APIs (Gemini, OpenAI, Ollama), PyTorch, scikit-learn, XGBoost, LightGBM, Optuna
+- **Embedded & IoT:** Arduino, ESP32, sensor integration, Twilio SMS alerts
 - **3D, Geospatial & Cloud:** Cesium, Mapbox GL, Three.js, Turf.js, Firebase, Supabase, Vercel Serverless
 
 ---
