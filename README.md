@@ -10,11 +10,12 @@ Currently building **[VibeCheckr](https://thevibecheckr.com)** and expanding acr
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[VibeCheckr (`vibe_aura`)](https://github.com/umitduran03/vibe_aura)** · [Live](https://thevibecheckr.com) | Bilingual (EN/TR) privacy-first multimodal AI web & mobile app featuring 13 interactive analysis tools. | Next.js, React, TypeScript, Tailwind CSS, Gemini & OpenAI APIs, Firebase, Capacitor |
-| **[MapReplyAI](https://github.com/umitduran03/MapReplyAI)** | AI-powered Google Maps review reply generator built as a Chrome Extension + backend API monorepo. | Plasmo, Next.js, React, TypeScript, Tailwind CSS |
-| **[3D Land & Terrain Analyzer (`arazi_analiz`)](https://github.com/umitduran03/arazi_analiz)** | Interactive 3D geospatial, terrain, solar, and parcel analysis web studio with DXF export. | React, Vite, Cesium, Mapbox GL, Three.js, Turf.js |
+| **[VibeCheckr](https://thevibecheckr.com)** · *Live (Private repo)* | Bilingual (EN/TR) privacy-first multimodal AI web & mobile app featuring 13 interactive analysis tools. | Next.js, React, TypeScript, Tailwind CSS, Gemini & OpenAI APIs, Firebase, Capacitor |
+| **[LLM Spatial Reasoning Benchmark (TR/EN)](https://github.com/y4nusemre/sec401-spatial-reasoning-tr-en)** · *Collaborator* | Benchmarking Gemini API and local Ollama LLMs on multi-hop 2D spatial reasoning across Turkish, English, and distractor prompts (ALKÜ SEC 401.2). | Python, Gemini API, Ollama, LLM Evaluation |
 | **[Hospital Readmission ML Pipeline (`datascience`)](https://github.com/umitduran03/datascience)** | End-to-end tabular ML study on 30-day diabetes readmission: MICE imputation, SMOTE vs. CTGAN, and GBDT/TabNet benchmarking. | Python, scikit-learn, XGBoost, LightGBM, PyTorch, TabNet, Optuna |
-| **[Uludağ Emlak (`uludagemlak`)](https://github.com/umitduran03/uludagemlak)** · [Live](https://uludagemlakk.com) | Production real estate platform with dynamic property listings, admin dashboard, and serverless SSR/SEO automation. | JavaScript, HTML/CSS, Firebase, Vercel Serverless |
+| **[Uludağ Emlak](https://uludagemlakk.com)** · *Live (Private repo)* | Production real estate platform with dynamic property listings, admin dashboard, and serverless SSR/SEO automation. | JavaScript, HTML/CSS, Firebase, Vercel Serverless |
+| **MapReplyAI** · *Private repo* | AI-powered Google Maps review reply generator built as a Chrome Extension + backend API monorepo. | Plasmo, Next.js, React, TypeScript, Tailwind CSS |
+| **3D Land & Terrain Analyzer** · *Private repo* | Interactive 3D geospatial, terrain, solar, and parcel analysis web studio with DXF export. | React, Vite, Cesium, Mapbox GL, Three.js, Turf.js |
 
 ---
 
@@ -22,7 +23,7 @@ Currently building **[VibeCheckr](https://thevibecheckr.com)** and expanding acr
 
 - **Computer Engineering Fundamentals:** Algorithms & Data Structures, Object-Oriented Programming, Databases & SQL, API & System Design, Git & Linux
 - **Web & Mobile Development:** TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Capacitor (iOS & Android), Browser Extensions
-- **AI & Data Science:** Python, Multimodal & LLM APIs (Gemini, OpenAI), PyTorch, scikit-learn, XGBoost, LightGBM, Optuna
+- **AI & Data Science:** Python, Multimodal & LLM APIs (Gemini, OpenAI, Ollama), PyTorch, scikit-learn, XGBoost, LightGBM, Optuna
 - **3D, Geospatial & Cloud:** Cesium, Mapbox GL, Three.js, Turf.js, Firebase, Vercel Serverless
 
 ---
