@@ -41,5 +41,6 @@ Focused on core software engineering, backend systems, applied machine learning,
 ## Links
 
 - ✉️ **Email:** [umitdrn03@gmail.com](mailto:umitdrn03@gmail.com)
+- 🌐 **VibeCheckr:** [thevibecheckr.com](https://thevibecheckr.com)
 - 🏡 **Uludağ Emlak:** [uludagemlakk.com](https://uludagemlakk.com)
 - 💻 **GitHub:** [@umitduran03](https://github.com/umitduran03)
